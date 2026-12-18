@@ -1,0 +1,27 @@
+IRIS-1.4.3 Reversed Code - Parts (Base64)
+==========================================
+Repo owner: ajwad-chemistry
+
+Is repo mein IRIS-1.4.3-reversed-code.zip ke 8 base64 parts hain:
+  IRIS-code.b64.part-01 ... IRIS-code.b64.part-08
+
+ZIP wapas banane ke liye saare parts ek folder mein download karein, phir:
+
+LINUX / MAC:
+  cat IRIS-code.b64.part-* > all.b64
+  base64 -d all.b64 > IRIS-1.4.3-reversed-code.zip
+
+WINDOWS (PowerShell):
+  Get-Content IRIS-code.b64.part-* | Set-Content all.b64
+  certutil -decode all.b64 IRIS-1.4.3-reversed-code.zip
+
+Zip ke andar:
+  - java-sources/           (25,500+ decompiled Java/Kotlin files - jadx)
+  - resources/              (AndroidManifest.xml, res, assets)
+  - js-bundle-decompiled.js (React Native Hermes bundle decompiled)
+  - js-bundle-original-hermes.hbc
+  - app.config.json
+  - README.txt
+
+App: IRIS-MX v1.4.3 (com.x201harsh.IRISMX)
+Tools: jadx 1.5.1, hermes-dec
